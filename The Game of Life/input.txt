@@ -1,0 +1,10 @@
+//Exemple de fichier d'entrée
+
+5 // Taille du plateau de jeu
+3 // Seuil de vie ou de mort
+100 // Nombre d’iterations
+00000 // Première ligne du plateau initial
+01110
+01110
+01010
+00000// dernière ligne du plateau initial
