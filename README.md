@@ -26,13 +26,13 @@ Le programme peut être utilisé avec la redirection de l’entrée et de la sor
 ```bash
 ./automate < input.txt > output.txt
 
-//input.txt contient le seuil, le nombre d’itérations et la grille initiale.
-//output.txt contient les générations calculées.
+##input.txt contient le seuil, le nombre d’itérations et la grille initiale.
+##output.txt contient les générations calculées.
 
 ## Compilation
 
 gcc automate.c -o automate
 
-//Exécution
+##Exécution
 ./automate
 
