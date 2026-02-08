@@ -36,3 +36,4 @@ gcc automate.c -o automate
 ##Exécution
 ./automate
 
+## Réalisé par JESSYCA KIOUBIA
